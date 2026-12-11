@@ -1,0 +1,4 @@
+# This is NOT a RedwoodJS project.
+# This file only exists so the Netlify CLI skips its monorepo "Projects detected"
+# package-selection check when deploying from the repository root.
+# The actual build command and publish directory are defined in netlify.toml.
