@@ -1,0 +1,13 @@
+[build]
+  command = "pnpm install --frozen-lockfile && pnpm --filter @workspace/achieva-student... run build"
+  publish = "artifacts/achieva-student/dist/public"
+
+[build.environment]
+  # Pin Node explicitly so the root redwood.toml marker can't change the default version.
+  NODE_VERSION = "24"
+
+# Single-page app: serve index.html for client-side routes (e.g. /login, /advisor).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
